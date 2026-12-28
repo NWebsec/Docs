@@ -21,7 +21,7 @@ You need to take care of the encryption by running your web application over TLS
 
 > Authentication events must invalidate unauthenticated sessions and create a new session identifier.
 
-[NWebsec.SessionSecurity](/projects/SessionSecurity/en/latest/) ensures that unauthenticated sessions IDs aren't reused for authenticated sessions and prevents session fixation attacks through the means of [Authenticated session identifiers](/projects/SessionSecurity/en/latest/nwebsec/Authenticated-session-identifiers.html).
+[NWebsec.SessionSecurity](/projects/SessionSecurity/en/latest/) ensures that unauthenticated sessions IDs aren't reused for authenticated sessions and prevents session fixation attacks through the means of [Authenticated session identifiers](/projects/SessionSecurity/en/latest/Authenticated-session-identifiers.html).
 
 ## The X-Download-Options header
 

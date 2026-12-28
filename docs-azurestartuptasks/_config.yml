@@ -16,11 +16,6 @@ defaults:
       path: ""
     values:
       layout: default
-  # Redirect pages for old readthedocs URLs: keep out of sitemap.xml.
-  - scope:
-      path: "TLS-hardening.html"
-    values:
-      sitemap: false
 
 # just-the-docs options
 search_enabled: true

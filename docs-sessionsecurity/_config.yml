@@ -16,19 +16,6 @@ defaults:
       path: ""
     values:
       layout: default
-  # Redirect pages for old readthedocs URLs: keep out of sitemap.xml.
-  - scope:
-      path: "Configuring-session-security.html"
-    values:
-      sitemap: false
-  - scope:
-      path: "Authenticated-session-identifiers.html"
-    values:
-      sitemap: false
-  - scope:
-      path: "AuthenticatedSessionIDManager.html"
-    values:
-      sitemap: false
 
 # just-the-docs options
 search_enabled: true
