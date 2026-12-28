@@ -14,6 +14,15 @@ defaults:
       path: ""
     values:
       layout: default
+  # Keep the root redirect page and the sitemap index out of sitemap.xml.
+  - scope:
+      path: "index.html"
+    values:
+      sitemap: false
+  - scope:
+      path: "sitemap-index.xml"
+    values:
+      sitemap: false
 
 # just-the-docs options
 search_enabled: true
