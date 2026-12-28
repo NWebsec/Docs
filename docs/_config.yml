@@ -23,6 +23,15 @@ defaults:
       path: "sitemap-index.xml"
     values:
       sitemap: false
+  # Redirect pages for old readthedocs URLs: keep out of sitemap.xml.
+  - scope:
+      path: "en/latest/nwebsec/NWebsec.html"
+    values:
+      sitemap: false
+  - scope:
+      path: "en/latest/nwebsec/NWebsec.Mvc.html"
+    values:
+      sitemap: false
 
 # just-the-docs options
 search_enabled: true
