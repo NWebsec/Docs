@@ -1,5 +1,6 @@
 ---
 title: "NWebsec libraries"
+description: "Overview of the NWebsec libraries for ASP.NET 4: the NWebsec HTTP module, NWebsec.Owin middleware and NWebsec.Mvc attributes, and when to use each."
 nav_order: 3
 has_children: true
 has_toc: false

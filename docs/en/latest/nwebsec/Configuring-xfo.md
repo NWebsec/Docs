@@ -1,5 +1,6 @@
 ---
 title: "X-Frame-Options"
+description: "Protect ASP.NET Core applications against clickjacking with the X-Frame-Options header, set to Deny or SameOrigin with NWebsec."
 nav_order: 8
 parent: "Configuration"
 ---

@@ -1,5 +1,6 @@
 ---
 title: "X-Xss-Protection"
+description: "Configure the X-XSS-Protection header in ASP.NET Core with NWebsec. Disable or enable the browser XSS filter and set block mode."
 nav_order: 9
 parent: "Configuration"
 ---

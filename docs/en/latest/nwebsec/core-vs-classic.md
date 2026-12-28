@@ -1,5 +1,6 @@
 ---
 title: "core vs classic"
+description: "How the NWebsec packages for ASP.NET Core and ASP.NET 4 differ, why there are two sets, and which of them future development focuses on."
 nav_order: 7
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: "NWebsec"
+description: "The NWebsec HTTP module adds security headers to ASP.NET 4 Web Forms and MVC applications through web.config, with no code changes needed."
 nav_order: 1
 parent: "NWebsec libraries"
 ---

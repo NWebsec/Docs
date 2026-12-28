@@ -1,5 +1,6 @@
 ---
 title: "Getting started"
+description: "Get started with NWebsec in ASP.NET 4: install the NuGet packages for MVC or other apps, remove version headers and add key security headers."
 nav_order: 2
 ---
 

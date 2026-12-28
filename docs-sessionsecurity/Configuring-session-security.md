@@ -1,5 +1,6 @@
 ---
 title: "Configuring session security"
+description: "Configure NWebsec.SessionSecurity in web.config: enable session fixation protection and use the machineKey or a separate authentication key."
 nav_order: 2
 ---
 

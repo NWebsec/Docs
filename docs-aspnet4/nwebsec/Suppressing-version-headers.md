@@ -1,5 +1,6 @@
 ---
 title: "Suppressing version headers"
+description: "Remove version headers such as X-AspNet-Version, X-AspNetMvc-Version and X-Powered-By from ASP.NET 4 and IIS responses with NWebsec."
 nav_order: 13
 parent: "Configuration"
 ---

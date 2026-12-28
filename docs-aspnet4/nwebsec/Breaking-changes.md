@@ -1,5 +1,6 @@
 ---
 title: "Breaking changes"
+description: "Breaking changes in NWebsec for ASP.NET 4, covering NWebsec 3.x and 4.x and NWebsec.Owin 2.x. Read this before upgrading to a new major version."
 nav_order: 5
 ---
 

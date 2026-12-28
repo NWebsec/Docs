@@ -1,5 +1,6 @@
 ---
 title: "Upgrade insecure requests"
+description: "Use the CSP upgrade-insecure-requests directive in ASP.NET Core with NWebsec to move a legacy site to HTTPS and avoid mixed content issues."
 nav_order: 5
 parent: "Configuration"
 ---

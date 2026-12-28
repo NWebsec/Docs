@@ -1,5 +1,6 @@
 ---
 title: "Redirect validation"
+description: "Detect and block unvalidated redirects in ASP.NET Core with NWebsec middleware. Allow trusted destinations and HTTP to HTTPS redirects."
 nav_order: 2
 parent: "Configuration"
 ---

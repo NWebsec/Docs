@@ -1,5 +1,6 @@
 ---
 title: "NWebsec libraries"
+description: "Overview of the NWebsec libraries for ASP.NET Core: middleware for security headers, MVC attributes for overrides, and tag helpers for CSP nonces."
 nav_order: 3
 has_children: true
 has_toc: false

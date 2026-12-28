@@ -1,5 +1,6 @@
 ---
 title: "Strict-Transport-Security"
+description: "Configure HTTP Strict Transport Security (HSTS) in ASP.NET 4 with NWebsec, using web.config or OWIN middleware, including the preload option."
 nav_order: 6
 parent: "Configuration"
 ---

@@ -1,5 +1,6 @@
 ---
 title: "X-Robots-Tag"
+description: "Control how search engines index your ASP.NET 4 site with the X-Robots-Tag header, set through NWebsec in web.config or OWIN middleware."
 nav_order: 12
 parent: "Configuration"
 ---

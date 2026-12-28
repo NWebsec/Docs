@@ -1,5 +1,6 @@
 ---
 title: "Referrer-Policy"
+description: "Choose a referrer policy for your ASP.NET 4 site and set it in a meta tag with the NWebsec HtmlHelper. Explains what each policy option does."
 nav_order: 3
 parent: "Configuration"
 ---

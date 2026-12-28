@@ -1,5 +1,6 @@
 ---
 title: "NWebsec.Owin"
+description: "NWebsec.Owin provides OWIN middleware for ASP.NET 4 that sets security headers such as CSP, HSTS and X-Frame-Options, and validates redirects."
 nav_order: 2
 parent: "NWebsec libraries"
 ---

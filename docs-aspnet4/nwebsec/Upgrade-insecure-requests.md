@@ -1,5 +1,6 @@
 ---
 title: "Upgrade insecure requests"
+description: "Use the CSP upgrade-insecure-requests directive in ASP.NET 4 with NWebsec to move a legacy site to HTTPS, using web.config or OWIN."
 nav_order: 5
 parent: "Configuration"
 ---

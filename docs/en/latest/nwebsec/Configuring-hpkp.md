@@ -1,5 +1,6 @@
 ---
 title: "Public-Key-Pins"
+description: "Configure the Public-Key-Pins (HPKP) header in ASP.NET Core with NWebsec middleware, including max-age, certificates, pin values and report URI."
 nav_order: 7
 parent: "Configuration"
 ---

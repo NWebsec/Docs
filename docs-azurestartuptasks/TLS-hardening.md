@@ -1,5 +1,6 @@
 ---
 title: "TLS hardening"
+description: "The TLS protocols and cipher suites that each version of NWebsec.AzureStartupTasks configures on Azure instances, and when the task reboots them."
 nav_order: 2
 ---
 

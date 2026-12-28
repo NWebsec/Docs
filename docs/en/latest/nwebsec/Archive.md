@@ -1,5 +1,6 @@
 ---
 title: "Archive"
+description: "Archived NWebsec documentation, kept for reference, covering packages that are no longer actively developed, such as NWebsec.AzureStartupTasks."
 nav_order: 8
 has_children: true
 has_toc: false

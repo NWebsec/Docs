@@ -1,5 +1,6 @@
 ---
 title: "X-Content-Type-Options"
+description: "Send the X-Content-Type-Options: nosniff header from ASP.NET 4 to prevent MIME sniffing, using NWebsec in web.config, OWIN or MVC."
 nav_order: 10
 parent: "Configuration"
 ---

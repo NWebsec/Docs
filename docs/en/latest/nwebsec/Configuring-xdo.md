@@ -1,5 +1,6 @@
 ---
 title: "X-Download-Options"
+description: "Send the X-Download-Options: noopen header from an ASP.NET Core application, using NWebsec middleware or an MVC attribute."
 nav_order: 11
 parent: "Configuration"
 ---

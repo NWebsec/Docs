@@ -1,5 +1,6 @@
 ---
 title: "NWebsec and the SDL"
+description: "See which Microsoft Security Development Lifecycle (SDL) requirements NWebsec helps you meet in ASP.NET Core, from CSP to redirect validation."
 nav_order: 6
 ---
 

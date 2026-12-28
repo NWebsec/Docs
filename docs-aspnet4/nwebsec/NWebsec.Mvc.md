@@ -1,5 +1,6 @@
 ---
 title: "NWebsec.Mvc"
+description: "NWebsec.Mvc sets security headers through attributes in ASP.NET MVC 3 and newer, so controllers and actions can override web.config settings."
 nav_order: 3
 parent: "NWebsec libraries"
 ---

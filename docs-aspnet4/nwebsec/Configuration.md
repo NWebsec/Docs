@@ -1,5 +1,6 @@
 ---
 title: "Configuration"
+description: "How to configure NWebsec for ASP.NET 4 in web.config, what the NuGet package adds, and how to set it up for IIS 6 or Classic Pipeline Mode."
 nav_order: 4
 has_children: true
 has_toc: false

@@ -1,5 +1,6 @@
 ---
 title: "NWebsec.AspNetCore.Mvc.TagHelpers"
+description: "Use NWebsec tag helpers in ASP.NET Core MVC views to add CSP nonces to script and style tags and to set the referrer policy in a meta tag."
 nav_order: 3
 parent: "NWebsec libraries"
 ---

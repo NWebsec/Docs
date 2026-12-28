@@ -1,5 +1,6 @@
 ---
 title: "Cache headers"
+description: "Stop browsers from caching sensitive pages in ASP.NET Core. Set no-cache HTTP headers with NWebsec middleware or an MVC filter attribute."
 nav_order: 1
 parent: "Configuration"
 ---

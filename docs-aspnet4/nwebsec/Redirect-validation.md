@@ -1,5 +1,6 @@
 ---
 title: "Redirect validation"
+description: "Detect and block unvalidated redirects in ASP.NET 4 with NWebsec. Configure allowed destinations in web.config or OWIN middleware."
 nav_order: 2
 parent: "Configuration"
 ---

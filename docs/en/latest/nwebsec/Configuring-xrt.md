@@ -1,5 +1,6 @@
 ---
 title: "X-Robots-Tag"
+description: "Control how search engines index your ASP.NET Core site with the X-Robots-Tag header, including PDF and Office files, using NWebsec."
 nav_order: 12
 parent: "Configuration"
 ---

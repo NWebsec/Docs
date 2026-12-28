@@ -1,5 +1,6 @@
 ---
 title: "Referrer-Policy"
+description: "Set the Referrer-Policy header in ASP.NET Core with NWebsec, using middleware, an MVC attribute or a tag helper. Lists all supported policies."
 nav_order: 3
 parent: "Configuration"
 ---

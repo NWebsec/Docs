@@ -1,5 +1,6 @@
 ---
 title: "Content-Security-Policy"
+description: "Configure Content-Security-Policy (CSP) in ASP.NET Core with NWebsec: directives, sources, script and style nonces, and report-only mode."
 nav_order: 4
 parent: "Configuration"
 ---

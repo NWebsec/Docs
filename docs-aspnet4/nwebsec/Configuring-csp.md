@@ -1,5 +1,6 @@
 ---
 title: "Content-Security-Policy"
+description: "Configure Content-Security-Policy (CSP) in ASP.NET 4 with NWebsec through web.config, OWIN or MVC attributes, with nonces and a report handler."
 nav_order: 4
 parent: "Configuration"
 ---

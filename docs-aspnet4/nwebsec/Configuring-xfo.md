@@ -1,5 +1,6 @@
 ---
 title: "X-Frame-Options"
+description: "Protect ASP.NET 4 applications against clickjacking with the X-Frame-Options header, using NWebsec in web.config, OWIN or MVC."
 nav_order: 8
 parent: "Configuration"
 ---

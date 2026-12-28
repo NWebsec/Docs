@@ -1,5 +1,6 @@
 ---
 title: "Cache headers"
+description: "Stop browsers from caching sensitive pages in ASP.NET 4 applications. Learn how cache headers affect privacy and set them with NWebsec."
 nav_order: 1
 parent: "Configuration"
 ---

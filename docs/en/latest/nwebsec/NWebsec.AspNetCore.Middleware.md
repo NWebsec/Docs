@@ -1,5 +1,6 @@
 ---
 title: "NWebsec.AspNetCore.Middleware"
+description: "NWebsec.AspNetCore.Middleware provides ASP.NET Core middleware for security headers such as CSP, HSTS and X-Frame-Options, and redirect validation."
 nav_order: 1
 parent: "NWebsec libraries"
 ---

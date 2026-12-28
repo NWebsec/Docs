@@ -1,5 +1,6 @@
 ---
 title: "Home"
+description: "NWebsec.SessionSecurity improves ASP.NET session security by binding each session identifier to the authenticated user's identity."
 nav_order: 1
 ---
 

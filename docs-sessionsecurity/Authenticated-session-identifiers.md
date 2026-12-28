@@ -1,5 +1,6 @@
 ---
 title: "Authenticated session identifiers"
+description: "How authenticated session identifiers protect ASP.NET applications against session fixation by tying session IDs to the logged-in user."
 nav_order: 3
 has_children: true
 has_toc: false

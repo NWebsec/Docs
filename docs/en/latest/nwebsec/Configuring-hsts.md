@@ -1,5 +1,6 @@
 ---
 title: "Strict-Transport-Security"
+description: "Configure HTTP Strict Transport Security (HSTS) in ASP.NET Core with NWebsec middleware, including max-age, includeSubDomains and preload."
 nav_order: 6
 parent: "Configuration"
 ---

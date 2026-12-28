@@ -1,5 +1,6 @@
 ---
 title: "NWebsec.AspNetCore.Mvc"
+description: "NWebsec.AspNetCore.Mvc configures security headers through MVC attributes, so controllers and actions can override the middleware settings."
 nav_order: 2
 parent: "NWebsec libraries"
 ---

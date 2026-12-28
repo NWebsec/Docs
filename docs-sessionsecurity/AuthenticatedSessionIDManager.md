@@ -1,5 +1,6 @@
 ---
 title: "AuthenticatedSessionIDManager"
+description: "How the AuthenticatedSessionIDManager creates and validates ASP.NET session IDs with HMAC-SHA256, plus its key management and security properties."
 nav_order: 1
 parent: "Authenticated session identifiers"
 ---

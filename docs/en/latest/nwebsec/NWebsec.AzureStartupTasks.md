@@ -1,5 +1,6 @@
 ---
 title: "NWebsec.AzureStartupTasks"
+description: "NWebsec.AzureStartupTasks hardens the TLS configuration of Azure cloud service instances. No longer actively maintained, documented for reference."
 nav_order: 1
 parent: "Archive"
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Home"
+description: "NWebsec.AzureStartupTasks provides a startup task that hardens the TLS configuration of Azure cloud services. Install it from NuGet or use the scripts."
 nav_order: 1
 ---
 

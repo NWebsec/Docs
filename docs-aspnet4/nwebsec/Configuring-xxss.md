@@ -1,5 +1,6 @@
 ---
 title: "X-Xss-Protection"
+description: "Configure the X-XSS-Protection header in ASP.NET 4 with NWebsec, through web.config, OWIN middleware or an MVC attribute."
 nav_order: 9
 parent: "Configuration"
 ---

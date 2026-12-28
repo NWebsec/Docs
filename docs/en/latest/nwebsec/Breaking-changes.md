@@ -1,5 +1,6 @@
 ---
 title: "Breaking changes"
+description: "Breaking changes between versions of the NWebsec.AspNetCore packages. Check this page before you upgrade NWebsec in an ASP.NET Core application."
 nav_order: 5
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: "Getting started"
+description: "Get started with NWebsec in ASP.NET Core: install the NuGet packages and add recommended security headers and redirect validation at startup."
 nav_order: 2
 ---
 

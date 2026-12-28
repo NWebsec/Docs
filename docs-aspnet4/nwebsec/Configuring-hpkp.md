@@ -1,5 +1,6 @@
 ---
 title: "Public-Key-Pins"
+description: "Configure the Public-Key-Pins (HPKP) header in ASP.NET 4 with NWebsec, using web.config or OWIN middleware to pin certificates or pin values."
 nav_order: 7
 parent: "Configuration"
 ---
