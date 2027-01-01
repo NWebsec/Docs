@@ -1,5 +1,6 @@
 ---
 title: "Home"
+tab_title: "NWebsec Classic Docs"
 description: "Documentation for NWebsec classic, the security libraries for ASP.NET 4 that set security headers, remove version headers and validate redirects."
 nav_order: 1
 ---

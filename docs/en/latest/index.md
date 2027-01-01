@@ -1,5 +1,6 @@
 ---
 title: "Home"
+tab_title: "NWebsec Core Docs"
 description: "Documentation for NWebsec, security libraries for ASP.NET Core that set security headers, control cache headers and stop dangerous redirects."
 nav_order: 1
 ---

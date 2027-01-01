@@ -1,4 +1,4 @@
-title: "NWebsec classic"
+title: "NWebsec Classic"
 description: "Security libraries for ASP.NET 4"
 theme: just-the-docs
 
@@ -23,6 +23,15 @@ heading_anchors: true
 aux_links:
   "NWebsec on GitHub":
     - "https://github.com/NWebsec/NWebsec"
+
+# Cross-link to the other docs version at the bottom of the left menu.
+# The path is joined to url + baseurl ("/en/aspnet4"), so "../latest/"
+# resolves to /en/latest/, both locally and in production.
+nav_external_links:
+  - title: "NWebsec Core docs"
+    url: "../latest/"
+    hide_icon: true
+    opens_in_new_tab: false
 
 # Color scheme supports "light" (default) and "dark"
 color_scheme: dark
