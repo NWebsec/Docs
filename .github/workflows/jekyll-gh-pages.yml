@@ -9,10 +9,9 @@
 name: Deploy Jekyll docs to GitHub Pages
 
 on:
-  # Runs on pushes to the branch your docs land on; only when docs change.
-  # Triggering from gh-pages for now to test the deploy; switch to master later.
+  # Runs on pushes to master (where the docs land); only when docs change.
   push:
-    branches: ["gh-pages"]
+    branches: ["master"]
     paths:
       - "docs/**"
       - "docs-aspnet4/**"
